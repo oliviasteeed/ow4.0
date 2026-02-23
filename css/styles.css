@@ -1,0 +1,405 @@
+:root {
+    --offwhite: #FCFAF7;
+    --offblack: #14161C;
+    --yellow: #FFF620;
+    --orange: #FF5C00;
+    --purple: #E13AF6;
+    --pink: #E63F70;
+    --green: #0D8A4E;
+    /* --lightblue: #3F44F5; */
+    --lightgreen: #8DF18F;
+    --blue: #3F44F5;
+
+}
+
+body {
+    background-color: var(--offwhite);
+    color: var(--offblack);
+    margin: 0;
+    padding: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+    margin: 0;
+    padding: 0;
+}
+
+/* navigation */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 1rem 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* border: 1px solid magenta; */
+}
+
+nav .site-title {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: "Reckless-Thin", serif;
+    font-size: 2rem;
+    letter-spacing: -0.18rem;
+    color: var(--purple);
+    opacity: 0;
+}
+
+
+nav .nav-right {
+    display: flex;
+    gap: 0.5rem;
+}
+
+nav a {
+    font-family: "ROM-con", serif;
+    font-size: 1.2rem;
+    text-decoration: none;
+    font-weight: 500;
+    color: var(--purple);
+    /* border: 1px solid magenta; */
+    background-color: var(--offwhite);
+    padding: 0 0.25rem 0 0.25rem;
+}
+
+nav a:hover {
+    background-color: var(--yellow);
+}
+
+/* site title */
+h1 {
+    font-family: "Reckless-Thin", serif;
+    font-size: 3.25rem;
+    font-weight: 100;
+    line-height: normal;
+    font-style: normal;
+    letter-spacing: -0.3rem;
+    /* border: 1px solid orange; */
+    text-align: center;
+    margin: 0 auto;
+    width: fit-content;
+    transform-origin: center center;
+    transition: transform 0.1s ease-out;
+}
+
+.hidden-o {
+    opacity: 0;
+}
+
+/* olivia statament */
+h2 {
+    font-family: "ROM-con", serif;
+    font-style: normal;
+    font-weight: 300;
+    font-size: 3rem;
+    letter-spacing: -0.15rem;
+    line-height: 1;
+}
+
+h2 .highlight {
+    background-color: var(--yellow);
+    padding: 0 4px;
+}
+
+.h2-with-gif {
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    position: relative;
+    /* border: red 1px solid; */
+}
+
+.h2-with-gif img {
+    opacity: 0;
+    position: fixed;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    width: auto;
+    height: auto;
+}
+
+.h2-with-gif:hover img {
+    opacity: 1;
+}
+
+.content-about{
+    /* max-width: 800px; */
+    /* border: orange 1px solid; */
+}
+
+.about-section {
+    /* border: 1px solid magenta; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4rem;
+    margin:8rem 8rem 4rem 8rem;
+
+}
+
+/* section title (case study, personal projects) */
+h3 {
+    text-align: center;
+    font-family: "ROM-reg";
+    font-size: 0.9rem;
+    font-style: normal;
+    font-weight: 400;
+    letter-spacing: -0.02rem;
+}
+
+/* project title (on card) */
+h4 {
+    font-family: "ROM-con", sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 1.5rem;
+    letter-spacing: -0.02rem;
+    margin: 1rem 0 0.5rem 0;
+    text-align: center;
+}
+
+p {
+    font-family: "Reckless", serif;
+    font-size: 1rem;
+    line-height: 1.5;
+    margin: 0.5rem 0;
+}
+
+.p-large {
+    font-family: "Reckless";
+    font-size: 1.5rem;
+    font-style: normal;
+    font-weight: 100;
+    line-height: 150%;
+    letter-spacing: -0.0225rem;
+}
+
+/* footer message */
+.p-footer {
+    font-family: "Reckless-Thin-Italic", serif;
+    font-size: 3rem;
+    text-align: center;
+    font-style: italic;
+    letter-spacing: -0.15rem;
+}
+
+/* small text like join the revolution or footer credits */
+.mini-text {
+    font-family: "ROM-reg", sans-serif;
+    font-size: 0.9rem;
+    font-style: normal;
+    font-weight: 300;
+    letter-spacing: -0.01rem;
+    text-align: center;
+}
+
+a {
+    color: var(--purple);
+    font-family: "ROM-con";
+    font-size: 1.5rem;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    text-decoration: none;
+}
+
+a:hover {
+    background-color: var(--yellow);
+}
+
+
+/*  layout */
+
+/* main content section */
+.content {
+    width: 80vw;
+    max-width: 1000px;
+    margin: 0 auto;
+    /* border: 1px solid red; */
+    align-items: center;
+    justify-content: center;
+}
+
+.content-landing {
+    /* border: 1px solid cyan; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+    margin-bottom:4rem;
+}
+
+
+.content-title {
+    position: relative;
+}
+
+.content-title h1 {
+    position: absolute;
+    top: 43%;
+    left: 50%;
+    transform: translate(-50%, -120%);
+    transform-origin: center center;
+}
+
+/*  title gif */
+.content-title img {
+    width: 440px;
+    height: auto;
+    /* border: 1px solid magenta; */
+    position: absolute;
+    top: -182px;
+    left: -228px;
+}
+
+.content-scrolldown {
+    /* border: 1px solid blue; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    bottom: 4rem;
+}
+
+.content-scrolldown p {
+    margin: 0;
+    padding: 0;
+}
+
+.content-scrolldown img {
+    width: 2.5rem;
+    height: 2.5rem;
+    /* border: 1px solid blue; */
+}
+
+/* for each section of project type or intro */
+.content-section {
+    /* border: 1px solid orange; */
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+    padding: 4rem 0 4rem 0;
+}
+
+.case-studies,
+.side-projects {
+    /* border: 1px solid green; */
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+    /* margin-bottom: 4rem; */
+}
+
+.writing-projects {
+    /* border: 1px solid pink; */
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+    /* margin-bottom: 4rem; */
+}
+
+.writing-projects .card {
+    /* border: 1px solid cyan; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    flex: 1 1 300px;
+    max-width: 350px;
+    min-width: 280px;
+    padding: 0;
+    height: fit-content;
+}
+
+.writing-projects .card img {
+    display: none;
+}
+
+.card {
+    /* border: 1px solid blue; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    width: 280px;
+    /* flex: 1 1 300px; 
+    max-width: 300px;
+    min-width: 280px; */
+    /* transition: transform 0.3s ease; */
+}
+
+.card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    /* transition: transform 0.4s ease; */
+}
+
+.card:hover img {
+    animation: float 3s ease-in-out infinite;
+}
+
+.card h4 a {
+    text-decoration: none;
+    text-align: center;
+    transition: none;
+    padding: 0 0.25rem 0 0.25rem;
+    font-size: 1.5rem;
+}
+
+.card:hover h4 a {
+    background-color: var(--yellow);
+}
+
+/* for project image floating up and down */
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0) scale(1.05);
+    }
+
+    50% {
+        transform: translateY(-10px) scale(1.05);
+    }
+}
+
+.card p {
+    text-align: center;
+}
+
+footer{
+    margin: 4rem 1rem 2rem 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+footer img{
+    width: 200px;
+    height: auto;
+}
+
+/* Color boxes strip */
+.color-boxes {
+    display: flex;
+    width: 100%;
+    height: 40px;
+    margin-top: 2rem;
+}
+
+.color-box {
+    flex: 1;
+    height: 100%;
+}

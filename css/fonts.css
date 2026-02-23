@@ -1,0 +1,55 @@
+@font-face {
+    font-family: "ROM-reg";
+    font-weight: 300;
+    font-style: normal;
+    src: url("../media/fonts/rom-reg/ABCROM-Regular-Trial.woff2") format("woff2"),
+}
+
+@font-face {
+    font-family: "ROM-con";
+    font-weight: 300;
+    font-style: normal;
+    src: url("../media/fonts/rom-con/ABCROMCondensed-Regular-Trial.woff2") format("woff2"),
+}
+
+@font-face {
+    font-family: "ROM-con";
+    font-weight: 500;
+    font-style: normal;
+    src: url("../media/fonts/rom-con/ABCROMCondensed-Book-Trial.woff2") format("woff2"),
+}
+
+@font-face {
+    font-family: "Reckless";
+    font-weight: 100;
+    font-style: normal;
+    src: url("../media/fonts/reckless/RecklessTRIALVF-Uprights.woff2") format("woff2"),
+}
+
+@font-face {
+    font-family: "Reckless";
+    font-weight: 300;
+    font-style: italic;
+    src: url("../media/fonts/reckless/RecklessTRIALVF-Italics.woff2") format("woff2"),
+}
+
+@font-face {
+    font-family: "Reckless-Light";
+    font-weight: 200;
+    font-style: normal;
+    src: url("../media/fonts/RecklessTRIAL-Light.woff2") format("woff2"),
+}
+
+@font-face {
+    font-family: "Reckless-Thin";
+    font-weight: 100;
+    font-style: normal;
+    src: url("../media/fonts/RecklessNeueTRIAL-Thin.woff2") format("woff2"),
+}
+
+@font-face {
+    font-family: "Reckless-Thin-Italic";
+    font-weight: 100;
+    font-style: italic;
+    src: url("../media/fonts/RecklessNeueTRIAL-ThinItalic.woff2") format("woff2"),
+}
